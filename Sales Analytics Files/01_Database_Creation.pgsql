@@ -1,4 +1,4 @@
-CREATE TABLE raw_sales (
+CREATE TABLE raw_data (
     product_name TEXT,
     category TEXT,
     price NUMERIC,
@@ -30,7 +30,7 @@ SELECT DISTINCT
     customer_segment,
     region,
     city
-FROM raw_sales;
+FROM raw_data;
 
 
 -- Suppliers
@@ -38,7 +38,7 @@ CREATE TABLE suppliers AS
 SELECT DISTINCT
     supplier_id,
     supplier_name
-FROM raw_sales;
+FROM raw_data;
 
 
 -- Products
@@ -48,7 +48,7 @@ SELECT DISTINCT
     product_name,
     category,
     supplier_id
-FROM raw_sales;
+FROM raw_data;
 
 
 -- Orders
@@ -58,7 +58,7 @@ SELECT DISTINCT
     customer_id,
     order_date,
     payment_method
-FROM raw_sales;
+FROM raw_data;
 
 
 -- Order Items
@@ -73,4 +73,4 @@ SELECT
     total_sales,
     profit,
     customer_rating
-FROM raw_sales;
+FROM raw_data;
